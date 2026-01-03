@@ -1,0 +1,7 @@
+{
+  "name": "AI NFT Art Studio App",
+  "description": "A cutting-edge platform for generating unique NFT artwork and metadata using Gemini's multimodal capabilities. Create, preview, and 'mint' your digital collection with ease.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
